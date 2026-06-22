@@ -1,0 +1,13 @@
+# Streamlit configuration
+# -----------------------------------------------------------------------------
+# Privacy: hide the developer toolbar so the deployed app does NOT expose a
+# "View source on GitHub" link or any reference to the underlying repository or
+# account. Visitors see only the app itself.
+[client]
+# "minimal" hides the app menu's developer options (including the GitHub source
+# link and "Fork"/"Star" badges) from everyone viewing the deployed app.
+toolbarMode = "minimal"
+
+[browser]
+# Do not send anonymous usage statistics.
+gatherUsageStats = false
