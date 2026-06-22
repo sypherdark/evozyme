@@ -9,6 +9,11 @@ modern protein engineering. You start with a baseline enzyme sequence, and the a
 breeds it across dozens of generations — mutating, scoring, and selecting — while
 plotting how the enzyme's predicted stability improves over time.
 
+> **Created by Lyna Saker** — a fresh high-school graduate passionate about
+> computational biology and protein-engineering research. Lyna built EvoZyme to
+> share her enthusiasm for this kind of science and to put her work out into the
+> world for anyone to explore. This is her project. 🌱
+
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
 ![Biopython](https://img.shields.io/badge/Science-Biopython-green)
@@ -148,5 +153,17 @@ explain the biology behind every calculation.
 
 ---
 
-*Built as a portfolio project for a Molecular Biotechnology application. EvoZyme is an
-educational simulation, not a laboratory-grade enzyme-design tool.*
+## 👩‍🔬 About the Author
+
+**EvoZyme was created by Lyna Saker.**
+
+Lyna is a fresh high-school graduate with a deep passion for computational biology,
+genetics, and protein-engineering research. She built EvoZyme to share her love of
+this field and to make her work openly available for anyone in the world to explore,
+learn from, and enjoy. If this project sparks your curiosity about how we might one
+day engineer enzymes to fight plastic pollution, then it has done its job. 🌍♻️
+
+---
+
+*Built by Lyna Saker as a portfolio project for a Molecular Biotechnology application.
+EvoZyme is an educational simulation, not a laboratory-grade enzyme-design tool.*

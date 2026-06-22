@@ -81,6 +81,7 @@ with st.sidebar:
     st.divider()
     st.caption("Built with Streamlit + Biopython. An educational model, "
                "not a lab-grade activity predictor.")
+    st.caption("👩‍🔬 Created by **Lyna Saker**")
 
 
 # =================================================================================
@@ -345,6 +346,24 @@ if "result" in st.session_state:
 else:
     st.info("👆 Set your parameters in the sidebar, then press **Evolve!** to start "
             "the simulation.")
+
+
+# =================================================================================
+# ABOUT THE AUTHOR
+# =================================================================================
+st.divider()
+st.subheader("👩‍🔬 About the Author")
+st.markdown(
+    """
+    **EvoZyme was created by Lyna Saker** — a fresh high-school graduate with a deep
+    passion for computational biology, genetics, and protein-engineering research.
+
+    Lyna built this project to share her enthusiasm for this kind of science and to
+    make her work openly available for **anyone in the world** to explore, learn from,
+    and enjoy. If it sparks your curiosity about how we might one day engineer enzymes
+    to fight plastic pollution, then it has done its job. 🌍♻️
+    """
+)
 
 
 # =================================================================================
